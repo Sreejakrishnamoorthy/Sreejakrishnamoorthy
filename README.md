@@ -32,7 +32,7 @@ Currently building AI-driven platforms during my internship at **Vilora Technolo
 
 ```java
 class Sreeja {
-    private String name = "Sreeja K";
+    private String name = "Sreeja Krishnamoorthy";
     private String location = "Puducherry, India";
     private String degree = "B.Tech — AI & Machine Learning, 2026";
 
