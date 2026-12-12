@@ -26,7 +26,7 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-I'm a final-year **AI & Machine Learning** engineer who loves turning research-grade ideas — Vision Transformers, LLM-powered recommendation engines — into products that actually ship. My work sits at the intersection of **deep learning and full-stack engineering**: training models that hit 90%+ accuracy on one side, and shipping the APIs and UIs that put them in front of real users on the other.
+I'm an **AI & Machine Learning** engineer who loves turning research-grade ideas — Vision Transformers, LLM-powered recommendation engines — into products that actually ship. My work sits at the intersection of **deep learning and full-stack engineering**: training models that hit 90%+ accuracy on one side, and shipping the APIs and UIs that put them in front of real users on the other.
 
 Currently building AI-driven platforms during my internship at **Vilora Technologies**, and constantly chasing the next interesting problem to model.
 
