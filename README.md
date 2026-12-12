@@ -170,7 +170,7 @@ class Sreeja {
 
 | Degree | Institution | Year | Score |
 |:---|:---|:---:|:---:|
-| B.Tech, AI & Machine Learning | Manakula Vinayakar Institute of Technology | 2026 | **CGPA 8.76** |
+| B.Tech, AI & Machine Learning | Manakula Vinayakar Institute of Technology | 2026 | **CGPA 8.83** |
 | Higher Secondary Education | Vivekanandha Higher Secondary School | 2022 | HSC 80.16% · SSLC 81.4% |
 
 </div>
