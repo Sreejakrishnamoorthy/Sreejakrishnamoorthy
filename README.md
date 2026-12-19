@@ -1,138 +1,111 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hey,%20I'm%20Sreeja%20K%20%F0%9F%91%8B&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI/ML%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLM%20Engineering&descAlignY=55&descSize=17" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Building%20intelligent%20AI%20agents%20and%20LLM%20systems;Generative%20AI%20%7C%20RAG%20%7C%20LangGraph%20%7C%20MCP;Open-source%20contributor%20%7C%20AI/ML%20Engineer;Always%20learning%2C%20always%20building" alt="Typing SVG" />
-<a href="https://linkedin.com/in/sreejakrishnamoorthy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sreejakrishnamoorthy2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://portfolio-murex-theta-66.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://github.com/Sreejakrishnamoorthy"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/></a>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0f172a%2C50%3A3730a3%2C100%3A0e7490&amp;height=210&amp;section=header&amp;text=Sreeja%20Krishnamoorthy&amp;fontSize=38&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;animation=fadeIn&amp;desc=AI%20%2F%20ML%20Engineer%20%20%E2%80%A2%20%20Generative%20AI%20%20%E2%80%A2%20%20Agentic%20AI&amp;descAlignY=61&amp;descSize=17" alt="Sreeja Krishnamoorthy — AI/ML Engineer, Generative AI and Agentic AI" width="100%" />Hi, I'm Sreeja K 👋
+AI/ML Engineer · Generative AI · Agentic AI · LLM Engineering
+<img src="https://readme-typing-svg.demolab.com?font=Fira%20Code&amp;weight=500&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=70A5FD&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Building%20reliable%20AI%20agents%20and%20LLM%20systems%3BRAG%20%7C%20LangGraph%20%7C%20MCP%20%7C%20FastAPI%3BLearning%20through%20research%20and%20open%20source" alt="Building reliable AI agents and LLM systems" width="750" />
+<a href="https://linkedin.com/in/sreejakrishnamoorthy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" height="30" /></a>
+<a href="https://portfolio-murex-theta-66.vercel.app"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" height="30" /></a>
+<a href="mailto:sreejakrishnamoorthy2004@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" height="30" /></a>
+<a href="https://github.com/Sreejakrishnamoorthy"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" height="30" /></a>
 
-
-
-<img src="https://komarev.com/ghpvc/?username=Sreejakrishnamoorthy&style=for-the-badge&color=70a5fd&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/badge/Puducherry,_India-📍-informational?style=for-the-badge&color=bf91f3"/></div>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&width=1000" width="100%"/>🧑‍💻 About Me
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>I'm a 2026 B.Tech Artificial Intelligence & Machine Learning graduate passionate about building reliable AI systems, autonomous agents and scalable backend applications. My experience spans Generative AI, Agentic AI, Retrieval-Augmented Generation (RAG), computer vision and full-stack development.
-
-Previously interned at Ignite Skylabs and Vilora Technologies, developing LLM-powered chatbots, recommendation agents and API integrations. Currently building LLMGateway and contributing to open source.
-
-Open to full-time AI/ML, GenAI, Agentic AI and Software Engineering opportunities.
-class Sreeja {
-    String name = "Sreeja Krishnamoorthy";
-    String location = "Puducherry, India";
-    String degree = "B.Tech AI & ML, 2026 | CGPA: 8.83/10";
-    String[] focus = {"Agentic AI", "RAG", "LLM Evaluation", "Backend Engineering"};
-    String[] languages = {"Python", "Java", "C", "JavaScript", "SQL"};
-    String currentlyBuilding = "LLMGateway";
+📍 Puducherry, India   ·   🎓 B.Tech AI & ML, 2026
+<img src="https://img.shields.io/badge/Open%20to%20full--time%20roles-047857?style=flat-square" alt="Open to full-time roles" height="24" /></div>✨ About me
+I'm a B.Tech Artificial Intelligence & Machine Learning graduate with hands-on internship experience in LLM-powered applications, intelligent agents, retrieval-augmented generation (RAG), computer vision and full-stack engineering.
+- 🔭 Currently building: LLMGateway — a multi-provider LLM gateway and evaluation platform.
+- 🌱 Exploring: LLM routing, MCP integrations, secure RAG, evaluation and scalable AI infrastructure.
+- 🌐 Open source: Contributed a Kling AI MCP discovery preset and regression tests to LiteLLM.
+- 🎓 Education: Manakula Vinayakar Institute of Technology — CGPA 8.83/10.
+- 💼 Seeking: Full-time AI/ML, GenAI, Agentic AI and Software Engineering roles.
+sreeja = {
+    "focus": ["Agentic AI", "Generative AI", "RAG", "LLM Engineering"],
+    "languages": ["Python", "Java", "C", "JavaScript", "SQL"],
+    "building": "LLMGateway",
+    "goal": "Build reliable AI systems that solve real problems."
 }
-<br clear="right"/><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&width=1000" width="100%"/>🛠️ Tech Arsenal
-<div align="center">Languages
-
-
-<img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-334155?style=flat-square"/>
-
-Generative AI & Agents
-
-
-<img src="https://img.shields.io/badge/LangChain-334155?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-334155?style=flat-square&logo=langgraph&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP-334155?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ollama-334155?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenAI%20API-334155?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini%20API-334155?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-334155?style=flat-square&logo=huggingface&logoColor=white"/>
-<img src="https://img.shields.io/badge/FAISS-334155?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-334155?style=flat-square"/>
-
-Machine Learning & Computer Vision
-
-
-<img src="https://img.shields.io/badge/PyTorch-334155?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-334155?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-334155?style=flat-square&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-334155?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-334155?style=flat-square&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vision%20Transformer-334155?style=flat-square"/>
-
-Backend & Frontend
-
-
-<img src="https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-334155?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/React%20Native-334155?style=flat-square&logo=reactnative&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-334155?style=flat-square&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-334155?style=flat-square&logo=streamlit&logoColor=white"/>
-
-Databases
-
-
-<img src="https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-334155?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/DB2-334155?style=flat-square&logo=ibm&logoColor=white"/>
-
-DevOps & Testing
-
-
-<img src="https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-334155?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pytest-334155?style=flat-square&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-334155?style=flat-square&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-334155?style=flat-square&logo=amazonwebservices&logoColor=white"/>
-</div><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&width=1000" width="100%"/>📊 GitHub Analytics
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Sreejakrishnamoorthy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sreejakrishnamoorthy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/><img src="https://streak-stats.demolab.com?user=Sreejakrishnamoorthy&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=Sreejakrishnamoorthy&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%"/></div>🏆 Trophy Wall
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Sreejakrishnamoorthy&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-</div><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&width=1000" width="100%"/>💼 Work Experience
-Ignite Skylabs — AI Engineer Intern
-Jan 2026 – May 2026 | Puducherry, India
-- Developed an LLM-powered RAG chatbot for the Ridemap application.
-- Integrated chatbot functionality with React Native through REST APIs.
-Vilora Technologies — Software Developer Intern
-Sep 2025 – Dec 2025 | Puducherry, India
-- Developed AI-powered job recommendation workflows using LangChain and LangGraph.
-- Integrated local and hosted LLMs using Ollama and OpenAI APIs.
-- Built full-stack functionality using React, Node.js and MongoDB.
-🌐 Open Source Contributions
+🌐 Open-source contributions
 LiteLLM — Kling AI MCP Gateway Preset
-- Pull request #57572 — Kling AI MCP discovery preset and regression tests.
-- Worked on Streamable HTTP transport and OAuth 2.1 discovery metadata.
-- Coordinated with Kling AI engineers, who confirmed live production discovery metadata on the PR.
-- Contribution submitted for review; merge status not claimed.
-🚀 Featured Projects
-<div align="center">Project	Stack	Highlights
-LLMGateway (in development)	Python · FastAPI · Pydantic · Pytest	Intelligent multi-provider LLM gateway designed for routing, caching, fallback, rate limiting and evaluation of cost, latency and reliability.
-DriveGuard AI	Python · YOLO · ByteTrack · OpenCV	Multimodal driver risk and road intelligence, including drowsiness, lane monitoring and risk scoring.
-Secure RAG Chatbot with Guardrails	LangChain · LangGraph · FAISS · FastAPI · Presidio	RAG system with prompt injection detection, PII protection, response validation and role-based access.
-Deepfake Detection using ViT	Python · ViT · OpenCV	AI-generated image and video detection with reported 92% accuracy.
-Medicinal Plant Identifier	Python · Deep Learning · Computer Vision	Indian medicinal plant recognition with reported 95% ViT accuracy.
-JobSuggestor.ai	React · Node.js · MongoDB · Ollama	LLM-powered personalized career recommendations.
-</div><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&width=1000" width="100%"/>🏅 Achievements & Certifications
-<div align="center">🏆	Achievement	Details
-📜	NPTEL Certification	Fundamentals of Artificial Intelligence
-💻	Udemy Certification	Hands-On React JS: From Beginner to Expert (Instructor: Learnify IT)
-🎯	Deepfake Detector	Built ViT model with 92% detection accuracy
-🌿	Plant Identifier	Built ViT model with 95% recognition accuracy
-</div><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=2&width=1000" width="100%"/>📑 Research & Conference
-- Presented research at ICoIED 2026, NIT Uttarakhand, February 16–17, 2026 (Paper ID 11).
-- Research interests: AI-generated image and video detection using Vision Transformers, and AI-powered medicinal plant identification.
-🎓 Education
-<div align="center">Degree	Institution	Year	Score
-B.Tech, AI & Machine Learning	Manakula Vinayakar Institute of Technology	2026	CGPA 8.83
-Higher Secondary Education	Vivekanandha Higher Secondary School	2022	HSC 80.16% · SSLC 81.4%
-</div>📚 Currently Exploring
-Agentic AI            → Multi-agent workflows, tool calling, MCP
-LLM Engineering       → Routing, evaluation, caching, observability
-Secure RAG            → Retrieval quality, guardrails, safety
-Backend Engineering   → FastAPI, testing, CI/CD, scalable systems
+<img src="https://img.shields.io/badge/Pull%20request%2057572-4338CA?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Pull request 57572" height="24" /> <img src="https://img.shields.io/badge/Submitted%20for%20review-475569?style=flat-square" alt="Submitted for review" height="24" />
+- Added a discovery preset for Kling AI's MCP integration and regression tests.
+- Worked with Streamable HTTP and OAuth 2.1 discovery metadata.
+- Collaborated with Kling AI engineers, who confirmed the live discovery metadata in the PR discussion.
+View pull request #57572 · Engineering confirmation
+🚀 Featured projects
+Project	What it does	Technologies
+LLMGateway · In development	Multi-provider LLM gateway designed for routing, caching, fallback, rate limiting and evaluation of cost, latency and reliability.	Python, FastAPI, Pydantic, Pytest
+DriveGuard AI	Multimodal driver and road-risk intelligence with object tracking, drowsiness detection and risk scoring.	YOLO, ByteTrack, OpenCV, Python
+Secure RAG Chatbot	Knowledge retrieval with prompt-injection detection, PII protection, response validation and access controls.	LangChain, LangGraph, FAISS, FastAPI, Presidio
+Deepfake Detection	Vision Transformer-based detection of AI-generated images and videos; achieved 92% accuracy in project evaluation.	ViT, PyTorch, OpenCV
+Indian Medicinal Plant Identification	Deep learning and computer vision for plant recognition; achieved 95% accuracy with ViT in project evaluation.	ViT, TensorFlow, OpenCV, Flask, Streamlit
+JobSuggestor.ai	LLM-powered personalized career recommendations through a full-stack application.	LangChain, LangGraph, Ollama, React, Node.js, MongoDB
+Explore my GitHub repositories
+💼 Experience
+AI Engineer Intern · Ignite Skylabs
+January 2026 – May 2026 · Puducherry, India
+- Developed an LLM chatbot using RAG for the Ridemap application.
+- Integrated chatbot functionality with a React Native application through REST endpoints.
+Software Developer Intern · Vilora Technologies
+September 2025 – December 2025 · Puducherry, India
+- Built AI-powered job recommendation workflows using LangChain and LangGraph.
+- Integrated local and hosted LLMs with Ollama and OpenAI APIs.
+- Developed full-stack application features using React, Node.js and MongoDB.
+<details>
+<summary>Additional professional experience</summary>Business Development Intern · Navabrind IT Solutions
+July 2026 – October 2026 · Remote
 
-<div align="center">💬 "Build intelligent systems that make everyday decisions easier."
-
-Thanks for stopping by — let's build something intelligent together! 🚀
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&animation=twinkling" width="100%"/></div>
+Supported business development and outreach across HVAC/MEP, electrical and building materials industries.
+</details>🛠️ Technical toolkit
+<div align="center">Languages
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="24" />
+<img src="https://img.shields.io/badge/Java-B45309?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="24" />
+<img src="https://img.shields.io/badge/C-475569?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" height="24" />
+<img src="https://img.shields.io/badge/JavaScript-A16207?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" height="24" />
+<img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square" alt="SQL" height="24" />
+Generative AI & Agentic Systems
+<img src="https://img.shields.io/badge/LangChain-166534?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain" height="24" />
+<img src="https://img.shields.io/badge/LangGraph-166534?style=flat-square&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph" height="24" />
+<img src="https://img.shields.io/badge/MCP-475569?style=flat-square" alt="MCP" height="24" />
+<img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" height="24" />
+<img src="https://img.shields.io/badge/Ollama-24292F?style=flat-square&amp;logo=ollama&amp;logoColor=white" alt="Ollama" height="24" />
+<img src="https://img.shields.io/badge/OpenAI%20API-0F766E?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI API" height="24" />
+<img src="https://img.shields.io/badge/Gemini%20API-2563EB?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" height="24" />
+<img src="https://img.shields.io/badge/Hugging%20Face-A16207?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face" height="24" />
+<img src="https://img.shields.io/badge/FAISS-4F46E5?style=flat-square" alt="FAISS" height="24" />
+Machine Learning & Computer Vision
+<img src="https://img.shields.io/badge/PyTorch-C2410C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="24" />
+<img src="https://img.shields.io/badge/TensorFlow-C2410C?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow" height="24" />
+<img src="https://img.shields.io/badge/Keras-B91C1C?style=flat-square&amp;logo=keras&amp;logoColor=white" alt="Keras" height="24" />
+<img src="https://img.shields.io/badge/scikit--learn-A16207?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" height="24" />
+<img src="https://img.shields.io/badge/OpenCV-4338CA?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" height="24" />
+<img src="https://img.shields.io/badge/Vision%20Transformer-4F46E5?style=flat-square" alt="Vision Transformer" height="24" />
+Application Engineering
+<img src="https://img.shields.io/badge/FastAPI-047857?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="24" />
+<img src="https://img.shields.io/badge/Flask-374151?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" height="24" />
+<img src="https://img.shields.io/badge/Node.js-166534?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" height="24" />
+<img src="https://img.shields.io/badge/React-0369A1?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="24" />
+<img src="https://img.shields.io/badge/React%20Native-0369A1?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React Native" height="24" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0E7490?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" height="24" />
+<img src="https://img.shields.io/badge/Streamlit-B91C1C?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" height="24" />
+Databases
+<img src="https://img.shields.io/badge/PostgreSQL-31548A?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" height="24" />
+<img src="https://img.shields.io/badge/MySQL-0369A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
+<img src="https://img.shields.io/badge/MongoDB-166534?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" height="24" />
+<img src="https://img.shields.io/badge/DB2-1D4ED8?style=flat-square&amp;logo=ibm&amp;logoColor=white" alt="DB2" height="24" />
+Engineering & Cloud
+<img src="https://img.shields.io/badge/Git-C2410C?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" height="24" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2563EB?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" height="24" />
+<img src="https://img.shields.io/badge/Docker-0369A1?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" height="24" />
+<img src="https://img.shields.io/badge/Linux-475569?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" height="24" />
+<img src="https://img.shields.io/badge/Pytest-2563EB?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="Pytest" height="24" />
+<img src="https://img.shields.io/badge/Postman-C2410C?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" height="24" />
+<img src="https://img.shields.io/badge/AWS-92400E?style=flat-square" alt="AWS" height="24" /></div>
+Core foundations: Data structures & algorithms · OOP · DBMS · REST APIs · Prompt engineering · Tool calling · RAG evaluation · Debugging
+🎓 Education & research
+Qualification	Institution	Year	Score
+B.Tech — Artificial Intelligence & Machine Learning	Manakula Vinayakar Institute of Technology	2026	8.83/10 CGPA
+- ICoIED 2026: Research paper presentation at NIT Uttarakhand, February 16–17, 2026 (Paper ID 11).
+- Research interests: Vision Transformers for AI-generated image and video detection; deep learning for Indian medicinal plant identification.
+- Certifications: NPTEL — Fundamentals of Artificial Intelligence; Udemy — Hands-On React JS: From Beginner to Expert; AWS Cloud Graduate.
+📈 GitHub activity
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sreejakrishnamoorthy&amp;theme=tokyo-night&amp;bg_color=0f172a&amp;color=93C5FD&amp;line=A78BFA&amp;point=2DD4BF&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" /><img src="https://streak-stats.demolab.com/?user=Sreejakrishnamoorthy&amp;theme=tokyonight-duo&amp;hide_border=true&amp;border_radius=12&amp;background=0F172A" alt="GitHub contribution streak" />View my GitHub contributions
+</div><div align="center">Let's connect and build intelligent systems together.
+LinkedIn · Portfolio · Email
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A0f172a%2C50%3A3730a3%2C100%3A0e7490&amp;height=100&amp;section=footer" alt="Decorative footer" width="100%" /></div>
