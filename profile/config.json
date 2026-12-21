@@ -1,0 +1,164 @@
+{
+  "username": "Sreejakrishnamoorthy",
+  "headerName": "SREEJA",
+  "fullName": "Sreeja Krishnamoorthy",
+  "role": "AI/ML Engineer | Generative AI | Agentic AI",
+  "location": "Puducherry, India",
+  "theme": "aurora",
+  "about": [
+    {
+      "message": "Building LLMGateway: routing, caching and model evaluation",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Contributed Kling AI MCP discovery tests to LiteLLM",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "Built RAG chatbots and intelligent agents at Ignite Skylabs",
+      "date": "May 2026"
+    },
+    {
+      "message": "Graduated B.Tech AI & ML, MVIT | CGPA 8.83/10",
+      "date": "May 2026"
+    },
+    {
+      "message": "Developed LLM career recommendations at Vilora Technologies",
+      "date": "Dec 2025"
+    }
+  ],
+  "stack": [
+    [
+      "Python",
+      "siPython"
+    ],
+    [
+      "Java",
+      ""
+    ],
+    [
+      "C",
+      "siC"
+    ],
+    [
+      "JavaScript",
+      "siJavascript"
+    ],
+    [
+      "LangChain",
+      "siLangchain"
+    ],
+    [
+      "LangGraph",
+      "siLanggraph"
+    ],
+    [
+      "MCP",
+      ""
+    ],
+    [
+      "Ollama",
+      "siOllama"
+    ],
+    [
+      "FastAPI",
+      "siFastapi"
+    ],
+    [
+      "PyTorch",
+      "siPytorch"
+    ],
+    [
+      "OpenCV",
+      "siOpencv"
+    ],
+    [
+      "React",
+      "siReact"
+    ],
+    [
+      "PostgreSQL",
+      "siPostgresql"
+    ],
+    [
+      "Docker",
+      "siDocker"
+    ],
+    [
+      "Linux",
+      "siLinux"
+    ],
+    [
+      "Git",
+      "siGit"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "LLMGateway",
+      "url": "https://github.com/Sreejakrishnamoorthy/LLM_Gateway",
+      "description": "Intelligent multi-provider LLM gateway, in development.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "LLMs",
+        "Evaluation"
+      ]
+    },
+    {
+      "name": "AI Image & Video Detection",
+      "url": "https://github.com/Sreejakrishnamoorthy/Deep-Fake-Detection",
+      "description": "Detects AI-generated images and videos using ViT. 92% accuracy.",
+      "language": "Python",
+      "tags": [
+        "ViT",
+        "PyTorch",
+        "OpenCV"
+      ]
+    },
+    {
+      "name": "Secure RAG Chatbot",
+      "url": "https://github.com/Sreejakrishnamoorthy?tab=repositories&q=RAG",
+      "description": "Secure retrieval with guardrails and PII protection.",
+      "language": "Python",
+      "tags": [
+        "RAG",
+        "LangGraph",
+        "FAISS"
+      ]
+    },
+    {
+      "name": "LiteLLM MCP PR",
+      "url": "https://github.com/BerriAI/litellm/pull/57572",
+      "description": "Kling AI discovery preset and regression tests.",
+      "language": "Python",
+      "tags": [
+        "MCP",
+        "OAuth 2.1",
+        "Open source"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Sreejakrishnamoorthy",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/sreejakrishnamoorthy/",
+      "icon": ""
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://portfolio-murex-theta-66.vercel.app",
+      "icon": "siVercel"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sreejakrishnamoorthy2004@gmail.com",
+      "icon": "siGmail"
+    }
+  ]
+}
